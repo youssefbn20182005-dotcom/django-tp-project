@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Django TP</title>
+</head>
+<body>
+
+<h1>Bienvenue sur mon site Django</h1>
+
+<form action="counter" method="post">
+{% csrf_token %}
+<textarea name="text" rows="10" cols="30"></textarea>
+<br><br>
+<input type="submit" value="Compter les mots">
+</form>
+
+<h2>Features</h2>
+
+{% for feature in features %}
+<h3>{{feature.name}}</h3>
+<p>{{feature.details}}</p>
+{% endfor %}
+
+<br>
+<a href="/login">Login</a> |
+<a href="/register">Register</a>
+
+</body>
+</html>
